@@ -1,0 +1,16 @@
+{
+  "name": "Vite + Tailwind Dev",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  },
+  "forwardPorts": [5173],
+  "postCreateCommand": "node -v && npm -v"
+}
